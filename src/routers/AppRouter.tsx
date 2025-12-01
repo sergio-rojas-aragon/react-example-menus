@@ -3,6 +3,8 @@ import InicioPage from "../features/inicio/inicio";
 import RedirigiendoPage from "../features/redirigiendo";
 import { LoadingProvider } from "../contexts/LoadingContext";
 import WelcomePage from "../features/welcome-layout/welcome";
+import { PublicRoute } from "./PublicRoute";
+import PrivateRoute from "./PrivateRoute";
 
 
 export default function AppRouter() {
@@ -10,16 +12,16 @@ export default function AppRouter() {
     <BrowserRouter>
       <LoadingProvider>
         <Routes>
-          <Route path="/" 
-          
+          <Route path="/login" element={ <InicioPage /> } />
+          <Route path="/*"
             element={
+              <PrivateRoute>
                 <Routes>
-                  <Route path="/inicio" element={ <InicioPage/> } />
+                  <Route path="/redirigiendo" element={<RedirigiendoPage />} />
+                  <Route path="/welcome" element={<WelcomePage />} />
                 </Routes>
-              
+              </PrivateRoute>
             } />
-          <Route path="/redirigiendo" element={<RedirigiendoPage />} />
-          <Route path="/welcome" element={<WelcomePage />} />
         </Routes>
       </LoadingProvider>
     </BrowserRouter>
@@ -27,8 +29,13 @@ export default function AppRouter() {
 }
 
 
-              // <PublicRoute>
-              //   <Routes>
-              //     <Route path="/" element={ <InicioPage/> } />
-              //   </Routes>
-              // </PublicRoute>
+          // <Route path="login" 
+          
+          //   element={
+          //     <PublicRoute>
+          //       <Routes>
+          //         <Route path="/login" element={ <InicioPage /> } />
+          //       </Routes>
+          //     </PublicRoute>
+              
+          //   } />

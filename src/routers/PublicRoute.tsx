@@ -9,13 +9,12 @@ interface Props {
 
 export const PublicRoute = ({ children } : Props) => {
 
-    const { token } = useAuth();
+    const { usrToken } = useAuth();
+
+    console.log("PublicRoute", usrToken);
     
     // si no tiene token se va a la pagina principal
-    if (!token) {
-        return <Navigate to="/"></Navigate>
-    }else{
-    
-        return 
+    if (!usrToken) {
+        return <Navigate to="/login"/>
     }
 }

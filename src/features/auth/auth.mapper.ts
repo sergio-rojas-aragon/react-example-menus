@@ -1,4 +1,4 @@
-import type { LoginResponse, OpcionesMenu, Perfil, Token, Usuario } from "./auth.model";
+import type { LoginResponse, OpcionesMenu, Perfil, UsrToken, Usuario } from "./auth.model";
 
 
 export const AuthMapper = (raw :any) : LoginResponse => {
@@ -37,12 +37,12 @@ export const AuthMapper = (raw :any) : LoginResponse => {
     // token
     //console.log("token", rawToken);
 
-    const token: Token = rawToken as Token;
+    const token: UsrToken = rawToken as UsrToken;
 
     //console.log("token final", token);
 
     const loginResponse : LoginResponse = {
-        token : token,
+        usrToken : token,
         opcionesMenu : menu,
         perfil: perfil,
         usuario: usuario,

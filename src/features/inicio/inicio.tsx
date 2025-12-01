@@ -1,5 +1,5 @@
 import { Button, FormControl, FormLabel, TextField} from '@mui/material'
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { authService } from '../../api/auth.service';
 import { useDispatch, useSelector } from 'react-redux';
 import { authThunk } from '../auth/authThunks';
@@ -45,6 +45,13 @@ export default function InicioPage() {
         return valid;
     };
 
+
+    useEffect(() => {
+        console.log("login data", loginData?.usrToken);
+    }, [])
+    
+
+
     const handleSubmit = async (e: React.FormEvent) => {
         // const locura = 5 / 0;
         // console.log("locura", locura);
@@ -63,7 +70,7 @@ export default function InicioPage() {
                     console.log("Login OK:", payload);
 
 
-                    console.log("login data", loginData?.token);
+                    console.log("login data", loginData?.usrToken);
 
                     navigate("/redirigiendo");
                 }
