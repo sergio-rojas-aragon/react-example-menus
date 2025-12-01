@@ -16,10 +16,6 @@ export const authThunk = createAsyncThunk(
             // obtengo los datos parseados
             const login = AuthMapper(data);
 
-            // quizas validacion despues.
-
-            //guardar los datos parseados.
-            //console.log("login ok", login);
             return login;
         // } catch (error) {
             

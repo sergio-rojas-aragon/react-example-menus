@@ -71,3 +71,10 @@ export default defineConfig([
   },
 ])
 ```
+
+Libraries
+
+```
+npm install redux-persist
+```
+
