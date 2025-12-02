@@ -6,11 +6,12 @@ export default function WelcomePage() {
 
 
     return(
-        <div>
+        <>
             <Header/>
-            <Sidebar />
-        </div>
-        
+            <div className="d-flex">
+                <Sidebar />
+            </div>
+        </>
     );
 
 }

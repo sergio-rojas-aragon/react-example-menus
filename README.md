@@ -78,3 +78,10 @@ Libraries
 npm install redux-persist
 ```
 
+```
+npm install react-bootstrap
+```
+
+npm install react-bootstrap bootstrap
+
+npm install @fortawesome/fontawesome-free

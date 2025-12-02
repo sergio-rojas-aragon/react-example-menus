@@ -1,0 +1,18 @@
+@media (min-width: 768px) {
+    .content-wrapper {
+        margin-left: var(--sidebar-width);
+        transition: margin-left 0.25s ease;
+    }
+}
+
+.sidebar-pc {
+    position: fixed !important;
+    left: 0 !important;
+    overflow-x: hidden !important;
+
+    width: var(--sidebar-width) !important;
+    height: var(--sidebar-height) !important;
+    top: var(--navbar-height) !important;
+
+    transition: width 0.25s ease !important;
+}
