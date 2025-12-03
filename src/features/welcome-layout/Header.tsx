@@ -7,8 +7,7 @@ import { NAVBAR_HEIGHT } from "../../constants";
 
 const Header = () => {
 
-
-    const { toggleMenus, setShowMobileMenu, collapsedMenu } = useLayout();
+    const {  setShowMobileMenu, sidebarCollapsed, toggleSidebar } = useLayout();
     // Navbar user menu
     const [showUserMenu, setShowUserMenu] = useState(false);
     const loginData = useSelector(
@@ -42,9 +41,9 @@ const Header = () => {
           <Button
             variant="outline-light"
             className="d-none d-md-block"
-            onClick={() => toggleMenus()}
+            onClick={() => toggleSidebar()}
           >
-            {collapsedMenu ? "»" : "«"}
+            {sidebarCollapsed ? "»" : "«"}
           </Button>
         </div>
 

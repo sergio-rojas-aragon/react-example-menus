@@ -7,10 +7,7 @@ export default function WelcomePage() {
 
     return(
         <>
-            <Header/>
-            <div className="d-flex">
-                <Sidebar />
-            </div>
+            <h1>welcome</h1>
         </>
     );
 
