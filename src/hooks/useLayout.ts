@@ -1,5 +1,5 @@
 import { useContext } from "react";
-import { LayoutContext, type LayoutContextType } from "../contexts/LayoutContext";
+import { LayoutContext, type LayoutContextType } from "../app/providers/LayoutContext";
 
 export const useLayout = () : LayoutContextType => {
     const context = useContext(LayoutContext);

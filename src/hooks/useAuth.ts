@@ -1,6 +1,6 @@
 
 import { useSelector } from "react-redux";
-import type { RootState } from "../store/store";
+import type { RootState } from "../app/store/store";
 
 
 export default function useAuth(){
@@ -9,6 +9,3 @@ export default function useAuth(){
 }
 
 
-// export const useAuth = () {
-
-// }
