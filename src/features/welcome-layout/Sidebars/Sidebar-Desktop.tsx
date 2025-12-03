@@ -1,10 +1,10 @@
 import { Collapse } from "react-bootstrap";
 import { COLLAPSED, EXPANDED, NAVBAR_HEIGHT } from "../../../constants";
 import { useLayout } from "../../../hooks/useLayout";
-import MenuItem from "../Menus/SidebarMenu";
+import MenuItem from "../Menus/MenuItem";
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import Menu from "../Menus/Menu";
+
 
 export default function SidebarDesktop() {
   const {
@@ -104,44 +104,7 @@ export default function SidebarDesktop() {
         </Collapse>
       </MenuItem>
 
-      {/* Facturación */}
-      <MenuItem
-        key={4}
-        icon="fa-solid fa-gear"
-        label="Facturación"
-        collapsed={sidebarCollapsed}
-        onClick={() => {
-          handleMenuClick(4);
-        }}
-        expandedFlag={openMenuId === 4}
-      >
-        <Collapse in={openMenuId === 4}>
-          <div className="ms-3 mt-2">
-            <div
-              className="text-white mb-2"
-              onClick={() => {
-                handleSubItemClick();
-              }}
-            >
-              welcome 1
-            </div>
-            <div
-              className="text-white mb-2"
-              onClick={() => {
-                handleSubItemClick;
-                navigate("/welcomedos");
-              }}
-            >
-              welcome 2
-            </div>
-            <div className="text-white mb-2" onClick={handleSubItemClick}>
-              Sub Item 3
-            </div>
-          </div>
-        </Collapse>
-      </MenuItem>
 
-      <Menu />
     </div>
   );
 }

@@ -1,7 +1,7 @@
 export interface LoginResponse {
     usuario: Usuario;
     perfil: Perfil;
-    opcionesMenu: OpcionesMenu[];
+    opcionesMenu?: OpcionesMenu[] | null;
     usrToken : UsrToken,
 }
 
