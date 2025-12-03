@@ -20,6 +20,7 @@ export default function SidebarDesktopRecursivo() {
   const [openMenuId, setOpenMenuId] = useState<number | null>(null);
   const loginData = useSelector((state: RootState) => state.auth.loginResponse);
   
+  console.log("logindata", loginData);
 
   const navigate = useNavigate();
 
@@ -43,7 +44,7 @@ export default function SidebarDesktopRecursivo() {
 
   return (
     <div
-      className="bg-success text-white p-2 d-none d-md-flex flex-column sidebar-pc"
+      className="bg-success text-white pt-2 pl-1 d-none d-md-flex flex-column sidebar-pc"
       style={
         {
           "--sidebar-width": `${sidebarCollapsed ? COLLAPSED : EXPANDED}px`,
