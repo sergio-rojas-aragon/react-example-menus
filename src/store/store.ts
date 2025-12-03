@@ -4,8 +4,6 @@ import {persistReducer} from "redux-persist";
 import rootReducer from "./rootReducer";
 import storage from "redux-persist/lib/storage";
 import { persistStore } from "redux-persist";
-// import authReducer, { setToken } from "./auth/auth-slice";
-
 
 const persistConfig = {
     key : 'root',
@@ -23,15 +21,8 @@ export const store = configureStore({
 });
 
 
-// export const store = configureStore({
-//     reducer: {
-//         auth: authSlice.reducer
-//     }
-// });
-
 export const persistor = persistStore(store);
 
-// export type RootState = ReturnType<typeof store.getState>;
 export type RootState = ReturnType<typeof store.getState>;
 export type AppDispatch = typeof store.dispatch;
 

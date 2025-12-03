@@ -1,5 +1,3 @@
-import { useSelector } from "react-redux";
-import type { RootState } from "../../store/store";
 import { Button, Dropdown, Navbar } from "react-bootstrap";
 import { useState } from "react";
 import { useLayout } from "../../hooks/useLayout";
@@ -10,11 +8,7 @@ const Header = () => {
     const {  setShowMobileMenu, sidebarCollapsed, toggleSidebar } = useLayout();
     // Navbar user menu
     const [showUserMenu, setShowUserMenu] = useState(false);
-    const loginData = useSelector(
-      (state: RootState) => state.auth.loginResponse
-    );
 
-    console.log("login data", loginData);
 
     return (
         <>

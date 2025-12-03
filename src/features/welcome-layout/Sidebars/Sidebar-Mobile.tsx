@@ -1,32 +1,13 @@
-// ResponsiveSidebarRB.tsx
-import React, { useState, type JSX } from "react";
-import {
-  Offcanvas,
-  OverlayTrigger,
-  Tooltip,
-  Collapse,
-} from "react-bootstrap";
-import { useLayout } from "../../hooks/useLayout";
-import { COLLAPSED, EXPANDED, NAVBAR_HEIGHT } from "../../constants";
-import "./layoutwrapper.css";
-import BreadcrumbWrapper from "./breadcrumb";
-import { Outlet } from "react-router-dom";
-import { useNavigate } from "react-router-dom";
-import SidebarDesktop from "./Sidebar-Desktop";
+import type { JSX } from "react";
+import { Offcanvas } from "react-bootstrap";
+import { useLayout } from "../../../hooks/useLayout";
 
 
 
-export default function SidebarResponsive(): JSX.Element {
-
-  const {  setShowMobileMenu, showMobileMenu, handleSubItemClick } = useLayout();
-  // Submenú Configuración
-  //const [openConfig, setOpenConfig] = useState<boolean>(false);
-
-  return (
+export default function SidebarMobile(): JSX.Element {
+    const {  setShowMobileMenu, showMobileMenu, handleSubItemClick } = useLayout();
+    return (
     <>
-      {/* SIDEBAR PC */}
-      <SidebarDesktop />
-
       {/* MENÚ MÓVIL OFFCANVAS */}
       <Offcanvas
         show={showMobileMenu}
@@ -56,9 +37,6 @@ export default function SidebarResponsive(): JSX.Element {
           </ul>
         </Offcanvas.Body>
       </Offcanvas>
-
-
     </>
-  );
+    );
 }
-

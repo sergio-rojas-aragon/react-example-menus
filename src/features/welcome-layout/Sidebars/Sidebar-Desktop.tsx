@@ -1,9 +1,10 @@
 import { Collapse } from "react-bootstrap";
-import { COLLAPSED, EXPANDED, NAVBAR_HEIGHT } from "../../constants";
-import { useLayout } from "../../hooks/useLayout";
-import MenuItem from "./SidebarMenu";
+import { COLLAPSED, EXPANDED, NAVBAR_HEIGHT } from "../../../constants";
+import { useLayout } from "../../../hooks/useLayout";
+import MenuItem from "../Menus/SidebarMenu";
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
+import Menu from "../Menus/Menu";
 
 export default function SidebarDesktop() {
   const {
@@ -139,6 +140,8 @@ export default function SidebarDesktop() {
           </div>
         </Collapse>
       </MenuItem>
+
+      <Menu />
     </div>
   );
 }

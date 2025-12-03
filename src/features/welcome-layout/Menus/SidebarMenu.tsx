@@ -13,14 +13,11 @@ interface MenuItemProps {
   expandedFlag?: boolean;
 }
 
-export default function MenuItem({
-  icon,
-  label,
-  collapsed,
-  onClick,
-  children,
-  expandedFlag,
-}: MenuItemProps) {
+export default function MenuItem({icon,label,collapsed,
+      onClick,
+      children,
+      expandedFlag,
+    }: MenuItemProps) {
   const content = (
     <div
       className="d-flex align-items-center text-white mb-1 p-2"
